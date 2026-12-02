@@ -34,10 +34,19 @@ Project Files
 
 How to Run
 
-1. Install the required libraries.
-2. Open the project in VS Code.
-3. Run "python web_scraping.py".
-4. Check the generated CSV dataset.
+1. Install Python.
+2. Open the project folder in VS Code.
+3. Open the terminal.
+4. Install the required libraries:
+
+   python -m pip install requests beautifulsoup4 pandas
+
+5. Run the Python file:
+
+   python web_scraping.py
+
+6. The scraped data will be saved in books_dataset.csv.
+
 
 Output
 
