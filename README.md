@@ -263,11 +263,13 @@ structured data from websites for further analysis.
   </tr>
 </table>
 
+
 <h2>👩‍💻 14. Author</h2>
 
 <p>
   👩‍💻 <b>Snehal Dighe</b><br>
-  🎓 BCS Graduate | Aspiring Data Analyst
+  🎓 BCS Graduate | Currently Pursuing MCS<br>
+  📊 Aspiring Data Analyst
 </p>
 
 <p>
@@ -276,6 +278,7 @@ structured data from websites for further analysis.
     Visit My GitHub Profile
   </a>
 </p>
+
 
 <hr>
 
